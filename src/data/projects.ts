@@ -68,7 +68,7 @@ export const projects: Project[] = [
     tags: ["Kotlin", "Jetpack Compose", "React", "Go"],
     thumbnail: "/media/myclan-thumb.jpg",
     demoVideo: "/media/myclan-demo.mp4",
-    webVersionUrl: "https://family-tracker-web-z4ur.onrender.com/",
+    webVersionUrl: "https://getmyclan.com/",
   },
   {
     id: "pdfland",
